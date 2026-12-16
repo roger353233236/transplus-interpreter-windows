@@ -1,0 +1,16 @@
+﻿dist/
+bin/
+obj/
+*.pdb
+*.exe
+*.zip
+*.ico
+*.dpapi
+*.wav
+*.log
+*.jsonl
+.env
+.env.*
+.vs/
+Thumbs.db
+
